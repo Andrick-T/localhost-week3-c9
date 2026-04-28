@@ -1,0 +1,67 @@
+.transaction-container {
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  max-width: 600px;
+  margin: 20px auto;
+  font-family: 'Inter', -apple-system, sans-serif;
+}
+
+.list-title {
+  color: #1a202c;
+  font-size: 1.25rem;
+  margin-bottom: 1.5rem;
+  font-weight: 600;
+}
+
+.transaction-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.transaction-table th {
+  text-align: left;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  color: #718096;
+  padding: 12px 8px;
+  border-bottom: 1px solid #edf2f7;
+}
+
+.transaction-table td {
+  padding: 16px 8px;
+  border-bottom: 1px solid #f7fafc;
+  color: #2d3748;
+}
+
+.text-right { text-align: right; }
+.font-medium { font-weight: 500; }
+
+/* Badges de Type */
+.badge {
+  padding: 4px 10px;
+  border-radius: 99px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.badge.income {
+  background-color: #c6f6d5;
+  color: #22543d;
+}
+
+.badge.expense {
+  background-color: #fed7d7;
+  color: #822727;
+}
+
+/* Couleurs des montants */
+.amount.income { color: #38a169; font-weight: 600; }
+.amount.expense { color: #e53e3e; font-weight: 600; }
+
+.no-data {
+  text-align: center;
+  color: #a0aec0;
+  padding: 40px;
+}
